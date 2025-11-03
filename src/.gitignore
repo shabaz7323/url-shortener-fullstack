@@ -1,0 +1,17 @@
+# Node backend
+node_modules/
+.env
+dist/
+build/
+logs/
+npm-debug.log*
+
+# React frontend
+client/node_modules/
+client/dist/
+client/.env
+
+# OS + editor files
+.DS_Store
+Thumbs.db
+*.log
